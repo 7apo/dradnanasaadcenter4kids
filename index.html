@@ -1,0 +1,1070 @@
+<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Adnan Asaad Center for Kids</title>
+    <meta name="description" content="Child mental health, behavioral support, speech services, and family guidance from Dr. Adnan Asaad Center for Kids.">
+    <meta name="robots" content="index,follow">
+    <link rel="canonical" href="https://7apo.github.io/dradnanasaadcenter4kids/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Dr. Adnan Asaad Center for Kids">
+    <meta property="og:description" content="Child mental health, behavioral support, speech services, and family guidance.">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-green: #18745c;
+            --accent-orange: #ed8a50;
+            --dark-blue: #17364b;
+            --light-bg: linear-gradient(135deg, #fff8f1 0%, #eef8f3 100%);
+            --surface-white: #ffffff;
+            --muted-text: #5d6e79;
+            --border: #e4ece8;
+            --shadow: 0 18px 48px rgba(23, 54, 75, 0.08);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            margin: 0;
+            padding: 0;
+            min-height: 100%;
+            font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #fff8f1 0%, #f5faf7 48%, #edf7f3 100%);
+            color: var(--dark-blue);
+            line-height: 1.65;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            z-index: -1;
+            background-image:
+                radial-gradient(circle at 16% 14%, rgba(255,255,255,0.9) 0%, transparent 9%),
+                radial-gradient(circle at 74% 18%, rgba(255,255,255,0.75) 0%, transparent 10%),
+                radial-gradient(circle at 26% 82%, rgba(255,255,255,0.6) 0%, transparent 9%),
+                radial-gradient(circle at 68% 78%, rgba(255,255,255,0.55) 0%, transparent 9%);
+            opacity: 0.9;
+            pointer-events: none;
+        }
+
+        img {
+            display: block;
+            max-width: 100%;
+            height: auto;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        button,
+        .button {
+            border: none;
+            cursor: pointer;
+            border-radius: 999px;
+            font-weight: 700;
+            transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        button:hover,
+        .button:hover {
+            transform: translateY(-2px);
+        }
+
+        .container {
+            width: min(1200px, calc(100% - 2rem));
+            margin: 0 auto;
+        }
+
+        header {
+            background: rgba(255,255,255,0.96);
+            backdrop-filter: blur(12px);
+            position: sticky;
+            top: 0;
+            z-index: 20;
+            border-bottom: 1px solid rgba(0,0,0,0.08);
+        }
+
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            padding: 1rem 0;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 0.9rem;
+        }
+
+        .site-logo {
+            width: 70px;
+            height: 70px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 18px;
+            box-shadow: var(--shadow);
+            background: linear-gradient(135deg, var(--primary-green), var(--accent-orange));
+            color: #ffffff;
+            font-size: 1.35rem;
+            font-weight: 800;
+            letter-spacing: 0.08em;
+        }
+
+        .brand-title {
+            margin: 0;
+            font-size: 1.3rem;
+            color: var(--primary-green);
+        }
+
+        .brand-tag {
+            margin: 0;
+            color: var(--muted-text);
+            font-size: 0.9rem;
+        }
+
+        .main-nav {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .main-nav a {
+            padding: 0.75rem 1rem;
+            color: var(--dark-blue);
+            border-radius: 999px;
+            transition: background-color 0.25s ease;
+        }
+
+        .main-nav a:hover {
+            background: rgba(245, 124, 0, 0.12);
+        }
+
+        .login-btn {
+            background: var(--accent-orange);
+            color: #fff;
+            padding: 0.85rem 1.5rem;
+            box-shadow: 0 10px 25px rgba(245, 124, 0, 0.25);
+        }
+
+        .hero {
+            background:
+                radial-gradient(circle at 15% 20%, rgba(255,210,140,0.18), transparent 14%),
+                radial-gradient(circle at 85% 80%, rgba(56,182,102,0.14), transparent 14%),
+                linear-gradient(135deg, #39a54a 0%, #ff7a18 60%);
+            padding: 5rem 1rem 4rem;
+            color: #fff;
+            text-align: center;
+            position: relative;
+            background-blend-mode: screen;
+            overflow: hidden;
+            border-radius: 34px;
+            box-shadow: 0 30px 70px rgba(20, 50, 80, 0.18);
+        }
+
+        /* Playful floating balloons and clouds for children */
+        .balloons {
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            overflow: hidden;
+            z-index: 0;
+        }
+        .balloon {
+            position: absolute;
+            font-size: 2.2rem;
+            filter: drop-shadow(0 8px 18px rgba(20,30,60,0.18));
+            animation: floatUp calc(10s + var(--i)s) ease-in-out infinite;
+            transform-origin: center bottom;
+            opacity: 0.95;
+        }
+        .balloon:nth-child(1) { left: 8%; bottom: -10%; --i:0; }
+        .balloon:nth-child(2) { left: 24%; bottom: -14%; --i:1.8; font-size:2.6rem }
+        .balloon:nth-child(3) { left: 44%; bottom: -12%; --i:1.2; }
+        .balloon:nth-child(4) { left: 64%; bottom: -16%; --i:2.6; }
+        .balloon:nth-child(5) { left: 84%; bottom: -9%; --i:0.6; }
+
+        @keyframes floatUp {
+            0% { transform: translateY(0) rotate(-6deg); }
+            50% { transform: translateY(-36vh) rotate(6deg) scale(1.03); }
+            100% { transform: translateY(-72vh) rotate(-6deg); }
+        }
+
+        /* Soft cloud decoration */
+        .cloud {
+            position: absolute;
+            width: 240px;
+            height: 80px;
+            background: rgba(255,255,255,0.85);
+            border-radius: 120px;
+            filter: blur(6px);
+            opacity: 0.85;
+            transform: translateY(-10%);
+        }
+        .cloud.c1 { left: 4%; top: 8%; width: 260px; height: 90px; }
+        .cloud.c2 { right: 6%; top: 14%; width: 200px; height: 74px; }
+
+        /* Make hero text sit above decorations */
+        .hero .hero-content { position: relative; z-index: 2; }
+
+        /* ensure balloons hidden on very small screens to avoid overlapping content */
+        @media (max-width: 480px) {
+            .balloon { display: none; }
+            .cloud { display: none; }
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at top center, rgba(255,255,255,0.12), transparent 40%);
+            pointer-events: none;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-size: clamp(2rem, 4vw, 3.4rem);
+            margin-bottom: 1rem;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.05;
+        }
+
+        .hero p {
+            max-width: 720px;
+            margin: 0 auto 1.8rem;
+            font-size: 1.05rem;
+            color: rgba(255,255,255,0.92);
+        }
+
+        .hero-buttons {
+            display: inline-flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+        }
+
+        .button-secondary {
+            background: rgba(255,255,255,0.12);
+            color: #fff;
+            padding: 0.95rem 1.5rem;
+            border: 1px solid rgba(255,255,255,0.25);
+        }
+
+        .section {
+            padding: 4rem 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 2rem;
+            color: var(--primary-green);
+            font-size: 1.75rem;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            width: 90px;
+            height: 4px;
+            background: var(--accent-orange);
+            display: block;
+            margin: 1rem auto 0;
+            border-radius: 999px;
+        }
+
+        .info-grid,
+        .card-grid,
+        .stats-grid {
+            display: grid;
+            gap: 1.5rem;
+        }
+
+        .info-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            align-items: center;
+        }
+
+        .info-card,
+        .service-card,
+        .stat-card {
+            background: var(--surface-white);
+            border-radius: 24px;
+            padding: 2rem;
+            box-shadow: var(--shadow);
+            border: 1px solid rgba(0,0,0,0.04);
+        }
+
+        .info-card h2,
+        .service-card h3,
+        .stat-card h3 {
+            margin-top: 0;
+            margin-bottom: 1rem;
+            color: var(--dark-blue);
+        }
+
+        .info-card p,
+        .service-card p,
+        .stat-card p {
+            color: var(--muted-text);
+            font-size: 1rem;
+        }
+
+        .info-card ul {
+            margin: 1.5rem 0 0;
+            padding-inline-start: 1.25rem;
+            color: var(--dark-blue);
+        }
+
+        .info-card li {
+            margin-bottom: 0.75rem;
+        }
+
+        .card-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .service-card {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .service-card span {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 56px;
+            height: 56px;
+            border-radius: 16px;
+            background: rgba(245, 124, 0, 0.12);
+            color: var(--accent-orange);
+            font-size: 1.4rem;
+        }
+
+        .stats-grid {
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+
+        .stat-card h3 {
+            font-size: 2.25rem;
+            margin-bottom: 0.5rem;
+            color: var(--primary-green);
+        }
+
+        .testimonial-card {
+            display: grid;
+            grid-template-columns: 1fr 250px;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .testimonial-card blockquote {
+            margin: 0;
+            font-size: 1.05rem;
+            color: var(--muted-text);
+            line-height: 1.9;
+        }
+
+        .testimonial-card cite {
+            display: block;
+            margin-top: 1rem;
+            font-weight: 700;
+            color: var(--dark-blue);
+        }
+
+        .contact-card {
+            padding: 2.5rem;
+            text-align: center;
+        }
+
+        .contact-card h3 {
+            margin-bottom: 0.75rem;
+        }
+
+        .contact-card p {
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-details {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .contact-chip {
+            background: rgba(47, 122, 62, 0.08);
+            padding: 0.9rem 1.25rem;
+            border-radius: 999px;
+            color: var(--dark-blue);
+            font-weight: 600;
+        }
+
+        .modal-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.45);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 1.5rem;
+            z-index: 100;
+        }
+
+        .modal {
+            width: min(430px, 100%);
+            background: var(--surface-white);
+            border-radius: 24px;
+            padding: 2rem;
+            box-shadow: 0 40px 90px rgba(0,0,0,0.18);
+            position: relative;
+        }
+
+        .modal h2 {
+            margin-top: 0;
+            color: var(--primary-green);
+            text-align: center;
+        }
+
+        .form-group {
+            margin-bottom: 1.25rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--dark-blue);
+            font-weight: 600;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 0.95rem 1rem;
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            font-size: 1rem;
+            outline: none;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 0.95rem 1rem;
+            background: var(--primary-green);
+            color: #fff;
+            font-size: 1rem;
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 1rem;
+            left: 1rem;
+            font-size: 1.6rem;
+            color: #9aa5ad;
+        }
+
+        footer {
+            padding: 2rem 0 1rem;
+            text-align: center;
+            color: var(--muted-text);
+        }
+
+        .footer-note {
+            margin-top: 0.75rem;
+            color: var(--dark-blue);
+            font-size: 0.95rem;
+        }
+
+        @media (max-width: 900px) {
+            .info-grid,
+            .card-grid,
+            .stats-grid,
+            .testimonial-card {
+                grid-template-columns: 1fr;
+            }
+
+            .testimonial-card {
+                grid-template-columns: 1fr;
+            }
+
+            .main-nav {
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 650px) {
+            .header-inner {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .main-nav {
+                justify-content: center;
+            }
+
+            .hero {
+                padding-top: 3.5rem;
+                padding-bottom: 3rem;
+            }
+        }
+
+        .header-inner {
+            padding: 0.8rem 0;
+        }
+
+        .site-logo {
+            width: 62px;
+            border-radius: 20px;
+        }
+
+        .site-logo-fallback {
+            width: 62px;
+            height: 62px;
+            flex: 0 0 62px;
+            display: grid;
+            place-items: center;
+            border-radius: 20px;
+            background: linear-gradient(135deg, var(--primary-green), #49a68a);
+            box-shadow: var(--shadow);
+            color: #fff;
+            font-size: 1.2rem;
+            font-weight: 700;
+        }
+
+        .brand-title {
+            font-size: 1.15rem;
+            letter-spacing: -0.02em;
+        }
+
+        .main-nav {
+            gap: 0.35rem;
+        }
+
+        .main-nav a {
+            font-size: 0.95rem;
+        }
+
+        .login-btn {
+            padding: 0.75rem 1.25rem;
+            background: var(--primary-green);
+            box-shadow: 0 8px 20px rgba(24, 116, 92, 0.18);
+        }
+
+        .hero {
+            min-height: 390px;
+            display: grid;
+            place-items: center;
+            background:
+                radial-gradient(circle at 15% 20%, rgba(255, 255, 255, 0.2), transparent 25%),
+                linear-gradient(130deg, #176b58 0%, #258c70 58%, #e18b58 130%);
+            border-radius: 30px;
+        }
+
+        .hero h1 {
+            text-wrap: balance;
+        }
+
+        .section {
+            padding-top: 3.5rem;
+            padding-bottom: 3.5rem;
+        }
+
+        .section-title {
+            color: var(--dark-blue);
+        }
+
+        .info-card,
+        .service-card,
+        .stat-card {
+            border-color: rgba(23, 54, 75, 0.06);
+            box-shadow: var(--shadow);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .service-card:hover,
+        .stat-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 24px 55px rgba(23, 54, 75, 0.12);
+        }
+
+        .form-group input:focus-visible,
+        button:focus-visible,
+        a:focus-visible {
+            outline: 3px solid rgba(237, 138, 80, 0.55);
+            outline-offset: 3px;
+        }
+
+        .modal-overlay.is-open {
+            display: flex;
+        }
+
+        .modal {
+            max-height: min(90vh, 760px);
+            overflow-y: auto;
+            border: 1px solid rgba(255, 255, 255, 0.7);
+        }
+
+        .modal-intro,
+        .demo-warning,
+        .portal-description {
+            color: var(--muted-text);
+            text-align: center;
+        }
+
+        .demo-warning {
+            padding: 0.8rem 1rem;
+            border-radius: 14px;
+            background: #fff5e9;
+            color: #784b2d;
+            font-size: 0.88rem;
+        }
+
+        .portal-section {
+            padding: 3rem 0 5rem;
+        }
+
+        .portal-heading {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .portal-heading h2 {
+            margin: 0;
+            color: var(--dark-blue);
+            font-size: clamp(1.7rem, 3vw, 2.4rem);
+        }
+
+        .portal-kicker {
+            margin: 0 0 0.35rem;
+            color: var(--primary-green);
+            font-weight: 700;
+        }
+
+        .portal-warning {
+            margin: 0 0 1.5rem;
+            padding: 1rem 1.2rem;
+            border: 1px solid #f0d7b8;
+            border-radius: 16px;
+            background: #fff8ec;
+            color: #704d2e;
+        }
+
+        .portal-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1.25rem;
+        }
+
+        .portal-card {
+            padding: 1.5rem;
+            border: 1px solid var(--border);
+            border-radius: 22px;
+            background: var(--surface-white);
+            box-shadow: var(--shadow);
+        }
+
+        .portal-card h3 {
+            margin: 0 0 1rem;
+            color: var(--dark-blue);
+        }
+
+        .portal-note-card {
+            grid-column: 1 / -1;
+        }
+
+        .portal-note {
+            width: 100%;
+            min-height: 150px;
+            padding: 1rem;
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            color: var(--dark-blue);
+            font: inherit;
+            resize: vertical;
+        }
+
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+
+        .portal-note:focus-visible {
+            outline: 3px solid rgba(237, 138, 80, 0.55);
+            outline-offset: 2px;
+        }
+
+        .portal-note-help {
+            margin: 0.5rem 0 0.9rem;
+            color: var(--muted-text);
+            font-size: 0.9rem;
+        }
+
+        .portal-note-clear {
+            padding: 0.7rem 1.15rem;
+            background: #edf4f0;
+            color: var(--dark-blue);
+        }
+
+        .portal-action {
+            padding: 0.7rem 1.15rem;
+            background: var(--primary-green);
+            color: #fff;
+        }
+
+        .portal-status {
+            min-height: 1.5em;
+            margin: 0.6rem 0 0;
+            color: var(--primary-green);
+        }
+
+        .portal-status.is-error {
+            color: #a23c30;
+        }
+
+        .portal-media-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            gap: 0.8rem;
+        }
+
+        .portal-media-item {
+            min-width: 0;
+            padding: 0.7rem;
+            border: 1px solid var(--border);
+            border-radius: 14px;
+        }
+
+        .portal-media-item img,
+        .portal-media-item video {
+            display: block;
+            width: 100%;
+            max-height: 210px;
+            object-fit: contain;
+            border-radius: 10px;
+            background: #f3f6f4;
+        }
+
+        .portal-media-name {
+            overflow-wrap: anywhere;
+            font-size: 0.88rem;
+        }
+
+        .portal-media-delete {
+            padding: 0.45rem 0.8rem;
+            background: #fff0ed;
+            color: #80392f;
+        }
+
+        .portal-upload {
+            display: block;
+            margin-top: 1rem;
+            color: var(--dark-blue);
+        }
+
+        .portal-upload input {
+            display: block;
+            max-width: 100%;
+            margin-top: 0.5rem;
+            font: inherit;
+        }
+
+        .login-status {
+            min-height: 1.5em;
+        }
+
+        .profile-list {
+            display: grid;
+            gap: 0.8rem;
+            margin: 0;
+        }
+
+        .profile-list div {
+            display: flex;
+            justify-content: space-between;
+            gap: 1rem;
+            padding-bottom: 0.7rem;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .profile-list div:last-child {
+            padding-bottom: 0;
+            border-bottom: 0;
+        }
+
+        .profile-list dt {
+            color: var(--muted-text);
+        }
+
+        .profile-list dd {
+            margin: 0;
+            font-weight: 700;
+            text-align: end;
+        }
+
+        .media-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 0.8rem;
+        }
+
+        .media-placeholder {
+            min-height: 125px;
+            display: grid;
+            place-items: center;
+            border-radius: 16px;
+            background: linear-gradient(135deg, #eaf5ef, #fff0e4);
+            color: var(--primary-green);
+            font-weight: 700;
+            text-align: center;
+        }
+
+        .media-placeholder span {
+            display: block;
+            font-size: 1.8rem;
+        }
+
+        .portal-empty {
+            color: var(--muted-text);
+            font-size: 0.92rem;
+        }
+
+        body.is-portal main > section:not(#member-portal),
+        body.is-portal footer,
+        body.is-portal .main-nav > a {
+            display: none;
+        }
+
+        #member-portal[hidden] {
+            display: none !important;
+        }
+
+        @media (max-width: 650px) {
+            .portal-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .portal-heading {
+                flex-direction: column;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                scroll-behavior: auto !important;
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+    </style>
+    <style>[dir="rtl"] { font-family: 'Cairo', 'Noto Sans Arabic', 'Inter', sans-serif; }</style>
+</head>
+<body>
+    <header>
+        <div class="container header-inner">
+            <div class="brand">
+                <span class="site-logo" role="img" aria-label="Dr. Adnan Asaad Logo">AA</span>
+                <div>
+                    <p class="brand-tag">سەنتەرێ دکتور عدنان اسعد
+بوخزمەتێن دەروونی
+پشکا زاروکان</p>
+                    <h1 class="brand-title">Dr. Adnan Asaad Center for Kids</h1>
+                </div>
+            </div>
+            <nav class="main-nav" aria-label="ناڤ باره‌ن">
+                <a href="#about">دەربارە</a>
+                <a href="#services">خزمەتگوزاری</a>
+                <a href="#programs">پرۆگرام</a>
+               <a href="#contact">پەیوەنی</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content container">
+                <h1>سه‌نته‌رێ د. عدنان اسعد    بە شێ چارەسەریا دەرونی یا زاروکان  </h1>
+                <p>تایبه‌تمه‌ندی نه‌خۆشیێن ده‌روونی و ڕه‌فتاری یێن زارۆكان ب باشترین ئاست</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="button button-secondary">پەیوەندی بکە</a>
+                </div>
+            </div>
+
+            <!-- Decorative balloons & soft clouds for children -->
+            <div class="balloons" aria-hidden="true">
+                <span class="balloon">🎈</span>
+                <span class="balloon">🎈</span>
+                <span class="balloon">🎉</span>
+                <span class="balloon">🎈</span>
+                <span class="balloon">🎈</span>
+            </div>
+            <div class="cloud c1" aria-hidden="true"></div>
+            <div class="cloud c2" aria-hidden="true"></div>
+        </section>
+
+        <section id="about" class="section container">
+            <h2 class="section-title">دەربارەی سەنتەری</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h2>ئارمانجێن سەنتەری</h2>
+                    <ul>
+                        <li>پێشكێشكرنا خزمەتگوزاریێن هه‌ڵسەنگاندن و دەستنیشانكرنا ئاریشێن  دەروونى يێن  دروست بۆ زاروكان.</li>
+                        <li>دیزاینكرن و جێبەجێكرنا پلانێن چاره‌سه‌رييا تاكه‌كه‌سى و کومەلی ب گوێرەى پێدڤیێن هەر زاروكه‌كى.</li>
+                        <li>ب هێزكرنا ساخلەميا دەروونى و بەرهەنگاربوونا نەخۆشى و ئاریشێن دەروونى و رەفتارى.</li>
+                        <li>گەشەپێدانا مەشق و راهێنانێن هزڕى و جڤاكى.</li>
+                        <li>ڕاستڤەكرنا رەفتارێن نەگونجای ب ڕێكا ڕێبازێن زانستى.</li>
+                        <li>پشتەڤانیكرنا راهێنانێن سەربەخۆیی و پشتبەستنا ل سەر خۆ.</li>
+                        <li>گەشەپێدانا راهێنانێن پەیوەندیدانێ و تێكەڵیا جڤاكى.</li>
+                        <li> ڕێنمایێن دەروونى و ڕاهێنانا بەردەوام بۆ دەیبابان.</li>
+                        <li>دویڤچوونا پێشكەفتنا زاروكان ب ڕێكا هه‌ڵسەنگاندنێن خولێن پەرە پێدانێ و ڕاپۆرتێن پسپۆرانە.</li>
+                    </ul>
+                </div>
+                <div class="info-card">
+                    <h2>سەنتەر خزمەتگوزاریێن خۆ پێشكێش دكەت بۆ ئەو زاروكێن دناڵێن ژ:</h2>
+                    <ul>
+                        <li>ئاریشە و تێکچونێن رەفتارى  </li>
+                        <li> ئاریشا زەحمەتیێن گونجاندنا جڤاكى<li>
+                        <li>ئاریشێن دلگرانى، دڵتەنگى و ترسیێ.</li>
+                        <li>نیشانێن خەمۆكیێ ل دەڤ زاروكان.</li>
+                        <li>لڤینەکا زێدە و ئاگەھ لخو هه بونەکا کێم (ADHD).</li>
+                        <li>ئاریشێن ئاخڤتنێ و د ناڤ بەرنامێن فرە-پسپۆر دا.</li>
+                        <li>زەحمەتی و ئاریشێن فێربوونێ.</li>
+                        <li>ئاریشێن گونجاندنا خێزانى و قوتابخانەیى.</li>
+                        <li>ئاریشێن ژ ئەنجامێ زەبر و قەیرانێن دەروونى .</li>
+                        <li>و حالەتێن دى يێن كو پێدڤى ب دەستتێوەردانا دەروونى يا پسپۆرى هەی.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="section container">
+            <h2 class="section-title">خزمەتگوزاری</h2>
+            <div class="card-grid">
+                <article class="service-card">
+                    <span>🧠</span>
+                    <h3>پشکا تەرکیز</h3>
+                    <p>تەڕکیز ئەوە کو تۆ هۆش و مێشکێ خۆ ب تەمامی بدەی ب تشتەکێ دیارکری، وەکی دەما تۆ گوهداریا مامۆستای دکەی د پولێ دا، یان پەرتووکەکێ دخوینی، یان یاریەکێ دکەی ب بێی کو مێشکێ تە بچیتە سەر تشتێن دی یێن دەوروبەر</p>
+                </article>
+                <article class="service-card">
+                    <span>🎓</span>
+                    <h3>پشکا ئەکادیمی</h3>
+                    <p>هەمی وان تشتێن خۆش و زانستی نە کو تۆ د قوتابخانێ دا فێر دبی، وەکی خویندنا پەرتووکان، نڤیسینا پەیڤان، و حیسابکرنا ژماران.</p>
+                </article>
+                <article class="service-card">
+                    <span>👄</span>
+                    <h3>پشکا ئاخفتنێ</h3>
+                    <p> بکارئینانا دەنگ و پەیڤانە دا کو تۆ بشێی بێژی "ئەز برسی مە"، "ئەز حەژ تە دکەم"، یان پێزانینان بدەی ب ئاخفتنەکا ڕوون</p>
+                </article>
+                <article class="service-card">
+                    <span>🤝</span>
+                    <h3>پشکا ڕاستڤەکردنی ڕەفتار</h3>
+                    <p>دەما زارۆکەک هەڵسوکەوتێن نەباش دکەت کو بێزارکرن یان زیانگەهاندن تێدا بیت، وەکی شەڕکرنێ یان نه‌گوھداریا یاسایان</p>
+                </article>
+                <article class="service-card">
+                    <span>👨‍👩‍👧</span>
+                    <h3>پشکا پەیووەندی</h3>
+                    <p>هەمی وان تشتێن کو دایک و باوک و زارۆکێن خۆش و بەرز دکەن، وەکی ڕێنمایی بۆ پەیوەندی باشتر، و ڕێنمایی بۆ چاوپێکەوتنێن خێزان</p>
+                </article>
+                <article class="service-card">
+                    <span>🧑‍🏫</span>
+                    <h3>پشکا پالپشتی ل سەر خو</h3>
+                    <p>ئەوە کو تۆ خۆ ب تنێ تشتێن خۆ بکەی ب بێی کو مۆلەتێ ژ کەسێ وەربگری یان ئاریشیا ب کەسێ بگەهینی، وەکی کراسکرنا جلکێن خۆ، کەنشتنا ددانێن خۆ، یان کۆمکرنا یاریێن خۆ.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="programs" class="section container">
+            <h2 class="section-title">زاروکێن دەرچووی</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>60+</h3>
+                    <p>پروگرامێن تایبەت</p>
+                </div>
+                <div class="stat-card">
+                    <h3>170+</h3>
+                    <p>زاروکێن دەرچووی</p>
+                </div>
+                <div class="stat-card">
+                    <h3>98%</h3>
+                    <p>رێژا سەرکەفتنێ</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section container">
+            <h2 class="section-title">پێزانینێن گرنگ</h2>
+            <div class="testimonial-card">
+                <div>
+                    <blockquote>📌 گرنگترین پێزانین و خزمەتگوزاری:
+ دەستنیشانکرن و چارەسەریا ئاریشێن دەروونی:
+سەنتەر کار ل سەر دەستنیشانکرنا زوو و چارەسەرکرنا کێشێن لایەنێ دەروونی یێن زارۆکان دکەت، وەکی:
+ کێشەیێن سەرنجدانێ و بزۆکیا زێدە (ADHD).
+ ترس، دلگرانیا زێدە (Anxiety)، و دڵتەنگی.
+ نەخۆشی و گیروبوونا د ئاخفتن و زۆربوونا ئارێشێن ئاخفتنێ دا.
+ تیمەکێ پسپۆڕ و ئامادەکری:
+د سەنتەری دا، ب تنێ دکتۆر خۆ بخۆ کار ناکەت، بەڵکو تیمەک ژ راهێنەر، دەروونناس، و ڕاھێنەرێن ئاخفتنێ (Speech Therapists) بەرهەڤن بۆ لێگەڕیان و بڕێڤەبرنا دانوستاندنێن ڕۆژانە ب شێوازەکێ زانستی.
+ شیاندن و راهێنانا ڕەفتاری (Behavior Therapy):
+خزمەتگوزاریێن تایبەت دهێنە پێشکەشکرن بۆ گۆڕینا ڕەفتارێن نەئاسایی یێن زارۆکی، تەڕکیزکرن ل سەر گەشەپێدانا شیانێن سەرەکی یێن زارۆکی (وەکی: تەڕکیز، پشتپەستن ل سەر خۆ، و پەیوەندیێن جڤاکی).
+ شێوکاریا ئاخفتنێ و زمانیریا زارۆکی:
+بۆ وان زارۆکێن کێشە د ئاخفتنێ دا هەین یان درەنگ ئاخفتینە، ڕاھێنانێن تایبەت دهێنە ئه‌نجامدان دا کو بشێن هەست و بیرۆکێن خۆ ب شێوازەکێ ڕوون بێژن.
+ ڕێنماییکرنا دایک و بابان:
+بەشەکێ گرنگ ژ کارێ سەنتەری ئەوە کو رێنمایی و ڕاهێنانێ ب دایک و بابان بدەت، دا کو بزانیت چاوا د مال دا مامەڵێ ب دروستی بگەهیننە زارۆکێ خۆ و ئاریشەیێن ڕەفتاری ڕابگرن.</blockquote>
+                    <cite>— تێبینی: ئەگەر تە ڤێت ب دروستی سەردانا سەنتەری بکی یان ژڤانەکی وەربگری، باشترە ب ڕێکا ژمارەیێن תרلەفۆنێ  یان ب شێوەیەکێ ڕاستەوخۆ ل جهێ سەنتەری دانیشتنێ ل سەر جۆری کێشەیا زارۆکێ خۆ بکەی.</cite>
+                </div>
+                <span class="site-logo" role="img" aria-label="Dr. Adnan Asaad Center for Kids">AA</span>
+            </div>
+        </section>
+
+        <section id="contact" class="section container">
+            <h2 class="section-title">ناڤو نیشان  و  ژمارا موبایلێ</h2>
+            <div class="contact-card info-card">
+                <h3>دەمەکێ باشە زاروکێ خو چارەسەر بکەی </h3>
+                <p>پێدڤیا تە ب پپشتەڤانیا تایبەت، هەڤپەیڤین یان ژی فێرکرنا زارۆکێ تە هەیە؟ ئه‌م د گه‌ڵ تە دا ینە بۆ چێکرنا پلانەکا تەمام</p>
+                <div class="contact-details">
+                    <div class="contact-chip">WhatsApp : <a href="https://wa.me/9647508830131" target="_blank" rel="noopener">+964 750 883 0131</a></div>
+                    <div class="contact-chip">Instagram : <a href="https://www.instagram.com/dr_adnanasaadcenter4kids/" target="_blank" rel="noopener">@dr_adnanasaadcenter4kids</a></div>
+                    <div class="contact-chip">📍 <a href="https://www.google.com/maps/place/Dr.+Adnan+Asaad+Mental+Health+Center/@36.8741533,42.9423907,16z/data=!4m6!3m5!1s0x40088dfcf15c40db:0x6a08c3739c21f024!8m2!3d36.8722689!4d42.9434794!16s%2Fg%2F11z65s8gmy?entry=ttu&g_ep=EgoyMDI2MDcyOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Dr. Adnan Asaad Mental Health Center</a></div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 Dr. Adnan Asaad Center for Kids. All Rights Reserved.</p>
+            <p class="footer-note">by muqdad ahmed slevanay</p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://7apo.github.io/dradnanasaadcenter4kids/sitemap.xml
