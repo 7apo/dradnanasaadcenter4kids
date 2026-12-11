@@ -1,9 +1,8 @@
-const CACHE_NAME = "dr-adnan-kids-public-v2";
+const CACHE_NAME = "dr-adnan-kids-public-v3";
 const APP_HOME = new URL("./", self.registration.scope).href;
 const APP_SHELL = [
   APP_HOME,
   new URL("./login.html", self.registration.scope).href,
-  new URL("./staff.html", self.registration.scope).href,
   new URL("./manifest.webmanifest", self.registration.scope).href,
   new URL("./assets/app-icon-192.png", self.registration.scope).href,
   new URL("./assets/app-icon-512.png", self.registration.scope).href
