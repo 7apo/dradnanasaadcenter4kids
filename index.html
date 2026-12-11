@@ -3,6 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#18745c">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Kids Center">
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="icon" href="./assets/app-icon-192.png" type="image/png">
+    <link rel="apple-touch-icon" href="./assets/app-icon-192.png">
     <title>Dr. Adnan Asaad Center for Kids</title>
     <meta name="description" content="Child mental health, behavioral support, speech services, and family guidance from Dr. Adnan Asaad Center for Kids.">
     <meta name="robots" content="index,follow">
@@ -905,6 +912,7 @@
                 <a href="#services">خزمەتگوزاری</a>
                 <a href="#programs">پرۆگرام</a>
                <a href="#contact">پەیوەنی</a>
+                <a href="#install-app">دابەزاندنا ئەپێ</a>
             </nav>
         </div>
     </header>
@@ -1057,6 +1065,18 @@
             </div>
         </section>
 
+        <section id="install-app" class="section container">
+            <h2 class="section-title">دابەزاندنا ئەپێ</h2>
+            <div class="contact-card info-card">
+                <p>ڤێ پەڕێ دکاریت ل مۆبایلێ وەک ئەپەکێ جودا بهێتە زیادکرن و بکارئینان.</p>
+                <button id="install-app-button" class="button button-secondary" type="button" hidden>دابەزاندنا ئەپێ</button>
+                <p id="install-app-status" class="login-status" role="status" aria-live="polite"></p>
+                <p class="portal-note-help"><strong>Android:</strong> ل Chrome دا پەڕێ ڤەکە و "دابەزاندنا ئەپێ" یان "Install app" هەلبژێرە.</p>
+                <p class="portal-note-help"><strong>iPhone / iPad:</strong> ل Safari دا کرتە ل Share بکە، پاشی "Add to Home Screen" هەلبژێرە.</p>
+                <p class="portal-note-help">ژوورا تایبەت یا خێزانێ د ڤێ وەشانێ دا بەردەست نینە.</p>
+            </div>
+        </section>
+
     </main>
 
     <footer>
@@ -1066,5 +1086,6 @@
         </div>
     </footer>
 
+    <script src="./pwa.js" defer></script>
 </body>
 </html>
